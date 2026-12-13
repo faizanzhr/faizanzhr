@@ -68,7 +68,7 @@ engineering background to explore intelligent, data-driven systems.
 
 ## 🤝 Connect
 
--   **Email:** fzaheer@mun.ca
+-   **Email:** 
 
 ------------------------------------------------------------------------
 
