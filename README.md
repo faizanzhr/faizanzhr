@@ -25,7 +25,7 @@ engineering background to explore intelligent, data-driven systems.
 
 ## 💼 Professional Experience
 
--   **Senior Engineer --- Institute of Industrial Control Systems**\
+-   **Senior Engineer --- Industrial Control Systems**\
     *April 2017 -- June 2026 \| Rawalpindi, Pakistan*\
     Worked on industrial system installation, testing and operation;
     process automation; embedded control and optimization algorithms;
